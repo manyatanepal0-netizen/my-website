@@ -1,0 +1,927 @@
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<title>N.K. International Management Pvt. Ltd.</title>
+
+<meta name="description"
+content="Waste management, bus terminal operations, landfill management, recycling and organic manure production services in Nepal.">
+
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+<style>
+
+:root{
+--navy:#102A43;
+--navy-dark:#0B1F33;
+--green:#274C43;
+--gold:#B08D57;
+
+--text:#25364A;
+--muted:#6B7280;
+
+--white:#ffffff;
+--off:#F7F6F3;
+--soft:#EEF3F7;
+
+--border:#D9E2EA;
+
+--shadow:
+0 12px 35px rgba(16,42,67,.08);
+
+--radius:16px;
+
+--heading:'Cormorant Garamond',serif;
+--body:'Inter',sans-serif;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+html{
+scroll-behavior:smooth;
+scroll-padding-top:80px;
+}
+
+.sh{
+cursor:pointer;
+user-select:none;
+transition:.3s;
+}
+
+.sh:hover{
+color:#0a4fa3;
+}
+
+.sh::after{
+content:"+";
+margin-left:auto;
+font-size:22px;
+font-weight:bold;
+}
+
+.sh.active::after{
+content:"−";
+}
+
+.section-content{
+max-height:0;
+overflow:hidden;
+transition:max-height .6s ease;
+}
+
+.section-content.open{
+max-height:10000px;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.navbar{
+flex-direction:column;
+height:auto;
+padding:1rem;
+}
+
+.nav-links{
+flex-wrap:wrap;
+justify-content:center;
+margin-top:10px;
+}
+
+.about-grid,
+.services-grid,
+.achieve-wrap,
+.gallery-grid,
+.contact-grid,
+.staff-banner,
+.csr-grid{
+grid-template-columns:1fr;
+}
+
+.stats-row{
+grid-template-columns:repeat(2,1fr);
+}
+
+.footer-grid{
+grid-template-columns:1fr;
+}
+
+}
+
+
+html{
+scroll-behavior:smooth;
+scroll-padding-top:90px;
+}
+
+body{
+font-family:var(--body);
+background:var(--off);
+color:var(--text);
+line-height:1.7;
+}
+
+/* ---------- TOPBAR ---------- */
+
+.topbar{
+background:var(--navy-dark);
+padding:10px 40px;
+display:flex;
+justify-content:flex-end;
+gap:24px;
+}
+
+.topbar a{
+text-decoration:none;
+color:#D7E3EF;
+font-size:13px;
+display:flex;
+align-items:center;
+gap:6px;
+}
+
+/* ---------- NAV ---------- */
+
+.navbar{
+position:sticky;
+top:0;
+z-index:999;
+background:rgba(255,255,255,.95);
+backdrop-filter:blur(16px);
+border-bottom:1px solid var(--border);
+
+height:84px;
+
+display:flex;
+align-items:center;
+justify-content:space-between;
+
+padding:0 40px;
+}
+
+.logo-wrap{
+display:flex;
+align-items:center;
+gap:14px;
+}
+
+.logo-icon{
+width:50px;
+height:50px;
+background:linear-gradient(
+135deg,
+var(--navy),
+var(--green)
+);
+
+border-radius:12px;
+
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.logo-icon i{
+font-size:24px;
+color:white;
+}
+
+.logo-text{
+font-weight:600;
+font-size:17px;
+color:var(--navy);
+line-height:1.3;
+}
+
+.logo-text span{
+display:block;
+font-size:12px;
+color:var(--muted);
+font-weight:400;
+}
+
+.nav-links{
+display:flex;
+gap:6px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:var(--navy);
+font-size:13px;
+font-weight:600;
+
+padding:10px 16px;
+border-radius:10px;
+
+transition:.35s;
+}
+
+.nav-links a:hover{
+background:var(--soft);
+color:var(--green);
+}
+
+/* ---------- HERO ---------- */
+
+.hero{
+background:
+linear-gradient(
+135deg,
+#102A43 0%,
+#173A58 50%,
+#274C43 100%
+);
+
+padding:120px 40px;
+
+text-align:center;
+color:white;
+}
+
+.hero-badge{
+display:inline-flex;
+align-items:center;
+gap:8px;
+
+padding:8px 18px;
+
+background:rgba(255,255,255,.08);
+
+border:1px solid rgba(255,255,255,.15);
+
+border-radius:50px;
+
+margin-bottom:24px;
+
+font-size:12px;
+}
+
+.hero h1{
+font-family:var(--heading);
+font-size:4.4rem;
+font-weight:700;
+margin-bottom:12px;
+}
+
+.hero .sub{
+font-size:15px;
+color:#D5E2EF;
+}
+
+.hero .tagline{
+max-width:900px;
+margin:24px auto 40px;
+font-size:17px;
+color:#E6EEF6;
+}
+
+.stats-row{
+display:grid;
+grid-template-columns:repeat(6,1fr);
+gap:14px;
+max-width:1100px;
+margin:auto;
+}
+
+.stat{
+background:rgba(255,255,255,.08);
+
+border:1px solid rgba(255,255,255,.15);
+
+backdrop-filter:blur(12px);
+
+border-radius:16px;
+
+padding:24px 10px;
+}
+
+.stat .n{
+font-size:30px;
+font-weight:700;
+}
+
+.stat .l{
+font-size:12px;
+color:#D9E5F0;
+margin-top:6px;
+}
+
+/* ---------- SECTION ---------- */
+
+.section{
+padding:90px 40px;
+}
+
+.section-alt{
+background:white;
+}
+
+.sh{
+font-family:var(--heading);
+font-size:44px;
+font-weight:600;
+
+display:flex;
+align-items:center;
+gap:12px;
+
+color:var(--navy);
+
+cursor:pointer;
+}
+
+.sh::after{
+content:"+";
+margin-left:auto;
+font-size:32px;
+font-weight:300;
+}
+
+.sh.active::after{
+content:"−";
+}
+
+.div{
+width:90px;
+height:3px;
+background:var(--gold);
+margin:16px 0 28px;
+}
+
+.sec-sub{
+color:var(--muted);
+margin-bottom:24px;
+}
+
+/* ---------- ACCORDION ---------- */
+
+.section-content{
+max-height:0;
+overflow:hidden;
+opacity:0;
+transform:translateY(-10px);
+
+transition:
+max-height .7s ease,
+opacity .35s ease,
+transform .35s ease;
+}
+
+.section-content.open{
+max-height:10000px;
+opacity:1;
+transform:translateY(0);
+}
+
+/* ---------- CARDS ---------- */
+
+.card,
+.sc,
+.ac,
+.csrc,
+.crow,
+.cform,
+.sb{
+background:white;
+
+border:1px solid var(--border);
+
+border-radius:var(--radius);
+
+box-shadow:var(--shadow);
+
+transition:.35s ease;
+}
+
+.card:hover,
+.sc:hover,
+.ac:hover,
+.csrc:hover,
+.sb:hover{
+transform:translateY(-5px);
+}
+
+.card-title,
+.sc-title,
+.csrc h4,
+.cform h3{
+font-family:var(--heading);
+color:var(--navy);
+}
+
+/* ---------- BUTTON ---------- */
+
+.btn-s{
+width:100%;
+padding:14px;
+
+background:var(--navy);
+color:white;
+
+border:none;
+border-radius:12px;
+
+font-weight:600;
+cursor:pointer;
+
+transition:.3s;
+}
+
+.btn-s:hover{
+background:var(--green);
+}
+
+/* ---------- FOOTER ---------- */
+
+.footer-top{
+background:var(--navy-dark);
+padding:70px 40px;
+}
+
+.ft-head{
+font-family:var(--heading);
+font-size:24px;
+color:white;
+margin-bottom:16px;
+padding-bottom:10px;
+border-bottom:1px solid rgba(255,255,255,.15);
+}
+
+.ft-item{
+color:#D9E4EF;
+margin-bottom:10px;
+font-size:13px;
+}
+
+.ft-item a{
+color:#D9E4EF;
+text-decoration:none;
+}
+
+.footer-bottom{
+background:#071624;
+padding:20px 40px;
+
+display:flex;
+justify-content:space-between;
+}
+
+.footer-bottom p{
+font-size:12px;
+color:#AFC2D5;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media(max-width:768px){
+
+.navbar{
+flex-direction:column;
+height:auto;
+padding:20px;
+}
+
+.nav-links{
+flex-wrap:wrap;
+justify-content:center;
+margin-top:15px;
+}
+
+.hero{
+padding:90px 25px;
+}
+
+.hero h1{
+font-size:2.8rem;
+}
+
+.stats-row{
+grid-template-columns:repeat(2,1fr);
+}
+
+.sh{
+font-size:34px;
+}
+
+.section{
+padding:70px 24px;
+}
+
+.about-grid,
+.services-grid,
+.achieve-wrap,
+.gallery-grid,
+.contact-grid,
+.staff-banner,
+.csr-grid,
+.footer-grid{
+grid-template-columns:1fr;
+}
+
+.footer-bottom{
+flex-direction:column;
+gap:10px;
+text-align:center;
+}
+
+}
+
+</style>
+<h2 style="position:absolute;left:-9999px">N.K. International Management Pvt. Ltd. Official Website</h2>
+</head>
+<body>
+
+<!-- ---------- TOPBAR ---------- -->
+<div class="topbar">
+  <a href="#"><i class="ti ti-phone"></i> +977 01 2345678</a>
+  <a href="#"><i class="ti ti-mail"></i> info@nkintl.com</a>
+</div>
+
+<!-- ---------- NAVBAR ---------- -->
+<header class="navbar">
+  <div class="logo-wrap">
+    <div class="logo-icon"><i class="ti ti-building-warehouse"></i></div>
+    <div class="logo-text">
+      N.K. International Management Pvt. Ltd. <span>Bharatpur-4, Chitwan, Nepal | Est. 2013</span>
+    </div>
+  </div>
+  <nav class="nav-links">
+<a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#csr">CSR</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- ---------- HERO ---------- -->
+
+
+
+
+
+
+<section class="hero">
+
+  <div class="hero-badge">Serving Nepal since 2013 — 11+ years of excellence</div>
+  <h1>N.K. International Management Pvt. Ltd.</h1>
+  <div class="sub">Bhartpur-4, Chitwan | Bharatpur Metropolitan City & Birgunj Metropolitan City</div>
+  <p class="tagline">Nepal's trusted partner in waste management, bus terminal operations, landfill management, scrap recycling & organic manure production — employing 650+ staff across two major metropolitan cities</p>
+
+  <div class="stats-row">
+    <div class="stat">
+      <div class="n">11+</div>
+      <div class="l">Years of Service</div>
+    </div>
+    <div class="stat">
+      <div class="n">61</div>
+      <div class="l">Wards covered</div>
+    </div>
+    <div class="stat">
+      <div class="n">3</div>
+      <div class="l">Bus terminals</div>
+    </div>
+    <div class="stat">
+      <div class="n">650+</div>
+      <div class="l">Total Staff</div>
+    </div>
+    <div class="stat">
+      <div class="n">Rs.49Cr+</div>
+      <div class="l">Govt. contribution</div>
+    </div>
+    <div class="stat">
+      <div class="n">2</div>
+      <div class="l">Metro cities</div>
+    </div>
+  </div>
+</section>
+</section>
+
+<!-- ---------- ABOUT ---------- -->
+<section id="about" class="section section-alt">
+<div class="section" id="about">
+  <div class="sh"><i class="ti ti-building-community" aria-hidden="true"></i> About us</div>
+  <div class="div"></div>
+<div class="section-content open">
+  <div class="about-grid">
+    <div class="card">
+      <div class="card-title"><i class="ti ti-info-circle"></i> Company details</div>
+      <div class="irow"><i class="ti ti-map-pin"></i><span class="lb">Head office</span><span class="vl">Bharatpur-4, Chitwan, Nepal</span></div>
+      <div class="irow"><i class="ti ti-calendar"></i><span class="lb">Established</span><span class="vl">2013 July 31 (2070 Shrawan BS)</span></div>
+      <div class="irow"><i class="ti ti-user"></i><span class="lb">Founder</span><span class="vl">Nepal Keshab</span></div>
+      <div class="irow"><i class="ti ti-map"></i><span class="lb">Operations</span><span class="vl">Bharatpur Metro City & Birgunj Metro City</span></div>
+      <div class="irow"><i class="ti ti-users"></i><span class="lb">Total staff</span><span class="vl">650+ employees across both cities</span></div>
+      <div class="irow"><i class="ti ti-phone"></i><span class="lb">Phone</span><span class="vl">056-595944</span></div>
+      <div class="irow"><i class="ti ti-mail"></i><span class="lb">Email</span><span class="vl">nk.int.cons@gmail.com</span></div>
+    </div>
+    <div class="card">
+      <div class="card-title"><i class="ti ti-target"></i> Our mission</div>
+      <p style="font-size:13px;color:var(--color-text-secondary);line-height:1.8;margin-bottom:0.75rem">N.K. International Management Pvt. Ltd. is one of Nepal's leading urban service management companies proudly employing over 650 staff across two major metropolitan cities. Since 2013, we deliver clean cities, smooth transit, scientific landfill management, and sustainable recycling — serving millions of citizens daily.</p>
+      <p style="font-size:12px;color:var(--color-text-secondary);line-height:1.7;font-style:italic">हाम्रो लक्ष्य नेपालका दुई प्रमुख महानगरपालिकाहरूलाई सफा, सुव्यवस्थित र विकसित बनाउनु हो। हामी ६५०+ कर्मचारीहरूसँग मिलेर यो लक्ष्य पूरा गर्दैछौं।</p>
+    </div>
+  </div>
+
+  <div style="margin-top:1.25rem">
+    <div class="card-title" style="font-size:14px;font-weight:500;display:flex;align-items:center;gap:6px;margin-bottom:0.75rem"><i class="ti ti-users" style="color:#1877F2;font-size:16px"></i> Our workforce</div>
+    <div class="staff-banner">
+      <div class="sb">
+        <div class="sicon blue"><i class="ti ti-map-pin" aria-hidden="true"></i></div>
+        <div>
+          <div class="snum">250+</div>
+          <div class="slbl">Staff in Bharatpur Metropolitan City<br>Terminals, waste management & operations</div>
+        </div>
+      </div>
+      <div class="sb">
+        <div class="sicon amber"><i class="ti ti-map-pin" aria-hidden="true"></i></div>
+        <div>
+          <div class="snum amber">400+</div>
+          <div class="slbl">Staff in Birgunj Metropolitan City<br>Terminals, landfill, waste management & operations</div>
+        </div>
+      </div>
+    </div>
+    <div class="staff-total">
+      <div class="st-left">
+        <i class="ti ti-users" aria-hidden="true"></i>
+        <div>
+          <h3>Total workforce across both metropolitan cities</h3>
+          <p>Dedicated professionals serving millions of citizens every day</p>
+        </div>
+      </div>
+      <div>
+        <div class="st-num">650+</div>
+        <div class="st-lbl">total employees</div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+  
+ </section>
+
+<!-- ---------- SERVICES ---------- -->
+<section id="services" class="section">
+<div class="section section-alt" id="services">
+  <div class="sh"><i class="ti ti-briefcase" aria-hidden="true"></i> Our services</div>
+  <div class="div"></div>
+
+<div class="section-content">
+  <div class="services-grid">
+    <div class="sc">
+      <div class="sc-head">
+        <div class="sc-icon"><i class="ti ti-trash" aria-hidden="true"></i></div>
+        <div class="sc-title">Waste management & fee collection</div>
+      </div>
+      <div class="tr"><i class="ti ti-map-pin"></i><div><div class="tn">Bharatpur Metropolitan City</div><div class="ta">Ward 1–29 | Full city coverage</div></div></div>
+      <div class="tr"><i class="ti ti-map-pin"></i><div><div class="tn">Birgunj Metropolitan City</div><div class="ta">Ward 1–32 | Full city coverage</div></div></div>
+      <div style="margin-top:8px">
+        <span class="badge bb">Waste collection</span>
+        <span class="badge bb">Fee collection</span>
+        <span class="badge bb">61 total wards</span>
+      </div>
+    </div>
+    <div class="sc">
+      <div class="sc-head">
+        <div class="sc-icon"><i class="ti ti-bus" aria-hidden="true"></i></div>
+        <div class="sc-title">Bus terminal operation & management</div>
+      </div>
+      <div class="tr"><i class="ti ti-building"></i><div><div class="tn">Central Bus Terminal</div><div class="ta">Bharatpur-9, Chitwan | 9 years</div></div></div>
+      <div class="tr"><i class="ti ti-building"></i><div><div class="tn">Narayangadh Buspark</div><div class="ta">Bharatpur-1, Chitwan | 9 years</div></div></div>
+      <div class="tr"><i class="ti ti-building"></i><div><div class="tn">Birgunj Buspark Terminal</div><div class="ta">Ward-16, Birgunj | 7 years | Rs. 2 Cr/yr to Birgunj Metro</div></div></div>
+      <div style="margin-top:8px">
+        <span class="badge bb">Rs. 5.18 Cr annual revenue</span>
+        <span class="badge bb">3 terminals</span>
+      </div>
+    </div>
+    <div class="sc">
+      <div class="sc-head">
+        <div class="sc-icon"><i class="ti ti-recycle" aria-hidden="true"></i></div>
+        <div class="sc-title">Landfill, recycling & organic manure</div>
+      </div>
+      <div class="tr"><i class="ti ti-map-pin"></i><div><div class="tn">Birgunj ISWM Landfill Site</div><div class="ta">Birgunj Metropolitan City | 7 years</div></div></div>
+      <div class="tr"><i class="ti ti-package"></i><div><div class="tn">Scrap / kabad sorting & sale</div><div class="ta">Bharatpur Metro City & Birgunj Metro City</div></div></div>
+      <div class="tr"><i class="ti ti-leaf"></i><div><div class="tn">Organic manure — free to farmers</div><div class="ta">Compost from biodegradable waste, Birgunj</div></div></div>
+      <div style="margin-top:8px">
+        <span class="badge bg">Both metro cities</span>
+        <span class="badge bg">ISWM standard</span>
+        <span class="badge bg">Zero waste</span>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+
+    </section>
+
+<!-- ---------- ACHIEVEMENTS ---------- -->
+<div class="section" id="achievements">
+  <div class="sh"><i class="ti ti-trophy" aria-hidden="true"></i> Achievements & government contributions</div>
+  <div class="div"></div>
+  <p class="sec-sub">Major financial contributions and service achievements since 2013</p>
+<div class="section-content">
+  <div class="achieve-wrap">
+    <div class="ac"><div class="aicon"><i class="ti ti-road" aria-hidden="true"></i></div><div><div class="aamt">Rs. 40 Crore+</div><div class="albl">Narayangadh–Hetauda toll tax contributed to government over 10 years</div></div></div>
+    <div class="ac"><div class="aicon"><i class="ti ti-road" aria-hidden="true"></i></div><div><div class="aamt">Rs. 9 Crore+</div><div class="albl">Naubise toll tax contributed to Nepal government over 3 years</div></div></div>
+    <div class="ac"><div class="aicon"><i class="ti ti-bus" aria-hidden="true"></i></div><div><div class="aamt">Rs. 5.18 Crore</div><div class="albl">Annual bus terminal revenue — Central Bus Terminal & Narayangadh Buspark</div></div></div>
+    <div class="ac"><div class="aicon"><i class="ti ti-building" aria-hidden="true"></i></div><div><div class="aamt">Rs. 2 Crore/yr</div><div class="albl">Annual contribution to Birgunj Metropolitan City from Birgunj Buspark Terminal</div></div></div>
+    <div class="ac"><div class="aicon"><i class="ti ti-trash" aria-hidden="true"></i></div><div><div class="aamt">Rs. 2.54 Crore</div><div class="albl">Annual waste management revenue — Bharatpur & Birgunj metro cities</div></div></div>
+    <div class="ac"><div class="aicon"><i class="ti ti-users" aria-hidden="true"></i></div><div><div class="aamt">650+ Staff</div><div class="albl">Bharatpur: 250+ employees | Birgunj: 400+ employees</div></div></div>
+  </div>
+  <div class="contrib-banner">
+    <div class="cb-left">
+      <div class="cb-icon"><i class="ti ti-building-bank" aria-hidden="true"></i></div>
+      <div>
+        <h3>Total government contribution to date</h3>
+        <p>Toll tax + municipal contributions since 2013</p>
+      </div>
+    </div>
+    <div>
+      <div class="cb-amt">Rs. 49 Crore+</div>
+      <div class="cb-albl">contributed to Nepal government & municipalities</div>
+    </div>
+  </div>
+</div>
+</div>
+
+
+<!-- ---------- CSR ---------- -->
+<section id="csr" class="section">
+   <div class="sh"><i class="ti ti-heart" aria-hidden="true"></i> Corporate social responsibility (CSR)</div>
+  <div class="div"></div>
+<div class="section-content">
+  <p class="sec-sub">Our commitment to society, employment and environment goes beyond business</p>
+  <div class="csr-grid">
+    <div class="csrc">
+      <div class="ci"><i class="ti ti-leaf" aria-hidden="true"></i></div>
+      <div><h4>Free organic manure distribution</h4><p>Biodegradable waste from Birgunj ISWM Landfill is converted into high-quality organic compost and distributed FREE to local farmers — supporting sustainable agriculture.</p><span class="badge bg" style="margin-top:6px">Free to farmers</span></div>
+    </div>
+    <div class="csrc">
+      <div class="ci"><i class="ti ti-recycle" aria-hidden="true"></i></div>
+      <div><h4>Scrap recycling — both metropolitan cities</h4><p>Recyclable kabad materials are carefully sorted and sold for reuse in both Bharatpur and Birgunj — reducing landfill load and promoting a circular economy.</p><span class="badge bg" style="margin-top:6px">Bharatpur & Birgunj</span></div>
+    </div>
+    <div class="csrc">
+      <div class="ci"><i class="ti ti-users" aria-hidden="true"></i></div>
+      <div><h4>Employment generation — 650+ jobs</h4><p>Proudly providing dignified employment to over 650 citizens across Bharatpur and Birgunj metropolitan cities — contributing directly to Nepal's economic development.</p><span class="badge bg" style="margin-top:6px">250+ Bharatpur</span><span class="badge bg" style="margin-top:6px">400+ Birgunj</span></div>
+    </div>
+    <div class="csrc">
+      <div class="ci"><i class="ti ti-road" aria-hidden="true"></i></div>
+      <div><h4>Government revenue contribution — Rs. 49 Crore+</h4><p>Over Rs. 49 crore contributed to Nepal government through toll tax collections and municipal revenue — directly supporting national road infrastructure and city development.</p><span class="badge bg" style="margin-top:6px">Rs. 49 Crore+ contributed</span></div>
+    </div>
+  </div>
+</div>
+</div>
+
+</section>
+
+<!-- ---------- GALLERY ---------- -->
+<section id="gallery" class="section section-alt">
+   <div class="section" id="gallery">
+<div class="sh"><i class="ti ti-photo" aria-hidden="true"></i> Photo gallery</div>
+  <div class="div"></div>
+<div class="section-content">
+  <p class="sec-sub">Our work across Bharatpur and Birgunj metropolitan cities</p>
+  <div class="gallery-grid">
+    <div class="gi"><i class="ti ti-trash" aria-hidden="true"></i><span>Waste collection — Bharatpur & Birgunj</span></div>
+    <div class="gi"><i class="ti ti-bus" aria-hidden="true"></i><span>Central Bus Terminal, Bharatpur-9</span></div>
+    <div class="gi"><i class="ti ti-bus" aria-hidden="true"></i><span>Narayangadh Buspark, Bharatpur-1</span></div>
+    <div class="gi"><i class="ti ti-bus" aria-hidden="true"></i><span>Birgunj Buspark Terminal, Ward-16</span></div>
+    <div class="gi"><i class="ti ti-package" aria-hidden="true"></i><span>Scrap sorting & sale — both cities</span></div>
+    <div class="gi"><i class="ti ti-leaf" aria-hidden="true"></i><span>Organic manure — free to farmers</span></div>
+  </div>
+</div>
+</div>
+
+</section>
+
+<!-- ---------- CONTACT ---------- -->
+<section id="contact" class="section">
+<div class="section section-alt" id="contact">
+  <div class="sh"><i class="ti ti-phone" aria-hidden="true"></i> Contact us</div>
+  <div class="div"></div>
+<div class="section-content">
+  <div class="contact-grid">
+    <div class="cinfo">
+      <div class="crow"><div class="cw"><i class="ti ti-map-pin" aria-hidden="true"></i></div><div><h4>Head office</h4><p>Bharatpur-4, Chitwan, Nepal</p></div></div>
+      <div class="crow"><div class="cw"><i class="ti ti-phone" aria-hidden="true"></i></div><div><h4>Phone</h4><a href="tel:056595944">056-595944</a></div></div>
+      <div class="crow"><div class="cw"><i class="ti ti-mail" aria-hidden="true"></i></div><div><h4>Email</h4><a href="mailto:nk.int.cons@gmail.com">nk.int.cons@gmail.com</a></div></div>
+      <div class="crow"><div class="cw"><i class="ti ti-building" aria-hidden="true"></i></div><div><h4>Bharatpur operations</h4><p>Central Bus Terminal (Ward-9), Narayangadh Buspark (Ward-1), Waste Mgmt (Ward 1–29)</p></div></div>
+      <div class="crow"><div class="cw"><i class="ti ti-building" aria-hidden="true"></i></div><div><h4>Birgunj operations</h4><p>Buspark Terminal (Ward-16), ISWM Landfill, Waste Mgmt (Ward 1–32)</p></div></div>
+      <div class="crow"><div class="cw"><i class="ti ti-clock" aria-hidden="true"></i></div><div><h4>Office hours</h4><p>Sunday – Friday: 10:00 AM – 5:00 PM</p></div></div>
+    </div>
+    <div class="cform">
+      <h3>Send us a message</h3>
+      <div class="fg"><label for="name">Your name / तपाईंको नाम</label><input id="name" type="text"></div>
+      <div class="fg"><label>Phone / Email</label><input type="text" placeholder="Phone number va email..."></div>
+      <div class="fg"><label>Subject / विषय</label><input type="text" placeholder="Ke bare ma..."></div>
+      <div class="fg"><label>Message / सन्देश</label><textarea placeholder="Tapai ko message yaha lekhnus..."></textarea></div>
+      <button class="btn-s">Send message</button>
+    </div>
+  </div>
+</div>
+</div>
+
+
+  </section>
+
+<!-- ---------- FOOTER ---------- -->
+<footer>
+  <div class="footer-top">
+  <div class="footer-grid">
+    <div>
+      <div class="ft-head">N.K. International Management Pvt. Ltd.</div>
+      <div class="ft-item"><i class="ti ti-map-pin" aria-hidden="true"></i>Bharatpur-4, Chitwan, Nepal</div>
+      <div class="ft-item"><i class="ti ti-calendar" aria-hidden="true"></i>Established: 2013 July 31</div>
+      <div class="ft-item"><i class="ti ti-user" aria-hidden="true"></i>Founder: Nepal Keshab</div>
+      <div class="ft-item"><i class="ti ti-users" aria-hidden="true"></i>650+ employees across both cities</div>
+      <div class="ft-item"><i class="ti ti-phone" aria-hidden="true"></i><a href="tel:056595944">056-595944</a></div>
+      <div class="ft-item"><i class="ti ti-mail" aria-hidden="true"></i><a href="mailto:nk.int.cons@gmail.com">nk.int.cons@gmail.com</a></div>
+    </div>
+    <div>
+      <div class="ft-head">Our services</div>
+      <div class="ft-item"><i class="ti ti-trash" aria-hidden="true"></i>Waste management & fee collection</div>
+      <div class="ft-item"><i class="ti ti-bus" aria-hidden="true"></i>Bus terminal operations</div>
+      <div class="ft-item"><i class="ti ti-recycle" aria-hidden="true"></i>ISWM Landfill management</div>
+      <div class="ft-item"><i class="ti ti-package" aria-hidden="true"></i>Scrap sorting & sale</div>
+      <div class="ft-item"><i class="ti ti-leaf" aria-hidden="true"></i>Organic manure production</div>
+    </div>
+    <div>
+      <div class="ft-head">Operating locations</div>
+      <div class="ft-item"><i class="ti ti-building" aria-hidden="true"></i>Central Bus Terminal — Bharatpur-9</div>
+      <div class="ft-item"><i class="ti ti-building" aria-hidden="true"></i>Narayangadh Buspark — Bharatpur-1</div>
+      <div class="ft-item"><i class="ti ti-building" aria-hidden="true"></i>Birgunj Buspark Terminal — Ward-16</div>
+      <div class="ft-item"><i class="ti ti-map-pin" aria-hidden="true"></i>Bharatpur Metro — Ward 1–29</div>
+      <div class="ft-item"><i class="ti ti-map-pin" aria-hidden="true"></i>Birgunj Metro — Ward 1–32</div>
+    </div>
+  </div>
+</div>
+<div class="footer-bottom">
+  <p>© 2025 N.K. International Management Pvt. Ltd. | Bharatpur-4, Chitwan, Nepal</p>
+  <p>056-595944 &nbsp;|&nbsp; nk.int.cons@gmail.com</p>
+</div>
+</footer>
+<script>
+
+document.querySelectorAll('.sh').forEach(header=>{
+
+header.addEventListener('click',()=>{
+
+const content=
+header.parentElement.querySelector('.section-content');
+
+header.classList.toggle('active');
+content.classList.toggle('open');
+
+});
+
+});
+
+document.querySelectorAll('.nav-links a').forEach(link=>{
+
+link.addEventListener('click',e=>{
+
+const target=document.querySelector(
+link.getAttribute('href')
+);
+
+if(target){
+
+e.preventDefault();
+
+const content=
+target.querySelector('.section-content');
+
+const heading=
+target.querySelector('.sh');
+
+if(content && !content.classList.contains('open')){
+content.classList.add('open');
+heading.classList.add('active');
+}
+
+target.scrollIntoView({
+behavior:'smooth',
+block:'start'
+});
+
+}
+
+});
+
+});
+
+</script>
+
+</body>
